@@ -72,7 +72,7 @@ Ahora podemos observar una sucesión de funciones seguir:
 
 ![image](https://user-images.githubusercontent.com/101057645/170740556-00379816-5a37-4522-9270-b4e5e88b5949.png) Isla completa
 
-La función seguir además de todo lo anteriormente mostrado también comprueba si la casilla cerrada puede ser viable para el final del laberinto (en función de la cantidad de pared que tiene alrededor) y si esta lo es, marca la casilla con el valor -1.
+La función seguir además de todo lo anteriormente mostrado también comprueba si la casilla cerrada puede ser viable para el final del laberinto (en función de la cantidad de pared que tiene alrededor) y si esta lo es, marca la casilla con el valor -1 (F).
 
 En esta situación todas las funciones "seguir" ya han terminado y volveriamos a la función crear. En una fase inicial el generador de laberintos se terminaba en esta situación pero esto tenia un problema ya que podria darse la situación en que el mapa quedase prácticamente vacio. Ante esta situación y tendiendo una erramienta tan potente como la función seguir se nos ocurrió la idea de generar islas.
 
@@ -84,7 +84,7 @@ Una vez más, la función seguir es llamada hasta que esta termine con su recurs
 
 ![image](https://user-images.githubusercontent.com/101057645/170743413-66122a32-1e32-4633-a7ee-3a08b0097643.png)
 
-Y al terminar este proceso volvemos a empezar hasta que no quede espacio libre en la matriz. 
+Y al terminar este proceso volvemos a empezar hasta que no quede espacio libre (o suficiente espacio libre) en la matriz. 
 
 
 ![image](https://user-images.githubusercontent.com/101057645/170744237-eb7c8780-3a3a-40d4-9bb7-e0afa6fabed7.png)
