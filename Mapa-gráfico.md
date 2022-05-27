@@ -47,7 +47,7 @@ Para empezar, esta función es capaz de reproducir el juego con diferentes campo
 ![image](https://user-images.githubusercontent.com/101057645/170783143-ac6a8048-803b-4a48-892c-306b65743be6.png)
 ![image](https://user-images.githubusercontent.com/101057645/170783283-51cd323a-5919-44e0-9d5f-74d3cddb7a02.png)
 
-Esta función trata de imprimir el personaje por encima del mapa y por encima del fondo, pero además al movernos por el mapa nos podemos dar cuenta de que el fondo se desplaza mas lento respecto del mapa dando la impresión de que este se encuentra más lejos. 
+Esta función trata de imprimir el personaje por encima del mapa y por encima del fondo, pero además, al movernos por el mapa nos podemos dar cuenta de que el fondo se desplaza mas lento respecto del mapa, dando la impresión de que este se encuentra más lejos. 
 
 Este se trata de un juego completamente serial, es decir, no existe un concepto de tiempo y no ocurre ningún evento sin la participación del usuario. Aún así hemos implementado una especie de animación dentro del juego, ya que al desplazarnos entre dos casillas esta función muestra un número de fotogramas intermedios en los cuales el personaje se encuentra en transición.
 
