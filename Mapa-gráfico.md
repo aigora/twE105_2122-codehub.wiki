@@ -61,9 +61,15 @@ La función,
 
 reutiliza el mapa cargado anteriormente para imprimirlo completo en la superficie principal, de manera que el usuario pueda ver como es el mapa sin saber completamente donde se encuentra.
 
+### Fondo del menú
 
+El fondo del menú es otro ejemplo de la combinación de la generación aleatoria y su versión grafica, para ello se utiliza la función:
 
+´void crearfondo(SDL_Surface **entrada);´
 
+![image](https://user-images.githubusercontent.com/101057645/170788717-7f315274-d342-4a15-aea1-5075325b1801.png)
+
+Esta función crea un mapa con las proporciones ideales para cubrir el fondo del menú. La entrada, ya transparentada, se le implanta por debajo esta generación.
 
  
 
